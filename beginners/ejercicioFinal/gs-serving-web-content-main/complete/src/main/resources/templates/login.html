@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h2>Iniciar sesión</h2>
+
+    <form action="/login" method="post">
+        Usuario: <input type="text" name="user"><br>
+        Password: <input type="password" name="pass"><br>
+        <button type="submit">Entrar</button>
+    </form>
+
+    <p style="color:red">
+        <span th:if="${param.error}">Credenciales incorrectas</span>
+    </p>
+</body>
+</html>

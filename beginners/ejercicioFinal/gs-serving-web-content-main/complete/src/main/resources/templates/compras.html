@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Compras realizadas</title>
+</head>
+<body>
+
+<h2>Listado de Compras</h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Cliente</th>
+            <th>Videojuego</th>
+            <th>Fecha</th>
+            <th>Precio</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr th:each="c : ${compras}">
+            <td th:text="${c.cliente.nombre}"></td>
+            <td th:text="${c.videojuego.nombreVideoJuego}"></td>
+            <td th:text="${c.fechaCompra}"></td>
+            <td th:text="${c.precioTotal}"></td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>

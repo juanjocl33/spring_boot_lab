@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html xmlns:th="https://www.thymeleaf.org">
+<head>
+    <title>Listado de Usuarios</title>
+</head>
+<body>
+
+<h2>Listado de clientes guardados</h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Nombre</th>
+            <th>Email</th>
+            <th>Sexo(s)</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        <tr th:each="c : ${clientes}">
+            <td th:text="${c.nombre}"></td>
+            <td th:text="${c.email}"></td>
+            <td th:text="${c.sexos}"></td>
+        </tr>
+    </tbody>
+</table>
+
+</body>
+</html>

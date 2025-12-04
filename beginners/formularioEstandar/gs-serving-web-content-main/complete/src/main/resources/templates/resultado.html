@@ -1,0 +1,13 @@
+<!DOCTYPE HTML>
+<html xmlns:th="http://www.thymeleaf.org">
+<head> 
+    <title>Getting Started: Serving Web Content</title> 
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8" />
+</head>
+<body>
+    <h2>Resultado del formulario</h2>
+    <p>El nombre es: <span th:text="${cliente.nombre}">Nombre</span></p>
+    <p>El email es: <span th:text="${cliente.email}">Email</span></p>
+    <p>El sexo es: <span th:text="${cliente.sexo}">Sexo</span></p>
+</body>
+</html>

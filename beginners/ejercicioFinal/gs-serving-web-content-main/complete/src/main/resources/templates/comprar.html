@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html 
+xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Realizar Compra</title>
+</head>
+<body>
+    <h2>Formulario de Compra</h2>
+    <form action="#" method="post">
+        <p><strong>Seleccionar Cliente:</strong></p>
+    <select name="clienteId" required>
+        <option value="">-- Selecciona un cliente --</option>
+        <option th:each="c : ${clientes}"
+                th:value="${c.id}"
+                th:text="${c.nombre}">
+        </option>
+    </select>
+
+    <br><br>
+
+    <p><strong>Seleccionar Videojuego:</strong></p>
+    <select name="videojuegoId" required>
+        <option value="">-- Selecciona un videojuego --</option>
+        <option th:each="v : ${videojuegos}"
+                th:value="${v.id}"
+                th:text="${v.nombreVideoJuego}">
+        </option>
+    </select>
+
+    <br><br>
+
+    <button type="submit">Comprar</button>
+
+    </form>
+</body>
+</html>
